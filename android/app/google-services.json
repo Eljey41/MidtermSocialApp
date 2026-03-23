@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "365483079802",
+    "project_id": "social-app-final-beef9",
+    "storage_bucket": "social-app-final-beef9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365483079802:android:a36752b72d1b2f4e87e3c3",
+        "android_client_info": {
+          "package_name": "com.example.social_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC534L-Yd0FOdYY4U9ptlGtJsaeH2N0lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365483079802:android:e7877985cb63cb0587e3c3",
+        "android_client_info": {
+          "package_name": "com.example.social_app_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC534L-Yd0FOdYY4U9ptlGtJsaeH2N0lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365483079802:android:3014307f2604d77987e3c3",
+        "android_client_info": {
+          "package_name": "com.example.socialapp_ui"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC534L-Yd0FOdYY4U9ptlGtJsaeH2N0lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
